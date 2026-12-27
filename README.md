@@ -3,33 +3,6 @@
 Freshman in **Data Science & Artificial Intelligence** at Da Nang University of Science and Technology (DUT).  
 Focused on **AI Engineering / Data Pipelines** and **Type-safe Backend** development.
 
-### **Skill**: 
-- **Front-end**: HTML/CSS, Flutter
-- **Back-end**: Gin, Fiber, Express.js
-- **Database**(basic): MongoDB, SQL
-- **Tools**(basic): Git
-- **Other**: Discord Bot(python and js)
-- **Language**: C/C++, Python(typed), JavaScript/TypeScript, Dart, GoLang(fiber, gin)
-
-**Learning**: Vulkan, Reactjs, Godot, Unity, Docker and Rust
-
-### **My favorite task**
-- Rebuild projects with high legacy
-- Continue developing abandoned projects
-
-### **The games I have played**:
-- OSU, AOV, HOK, ONI, Factorio, Mindustry, PvZ (version 1 & 2), Endfield
-
----
-
-### **GitHub Stats**
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=PNMnasa&theme=radical&show_icons=true&include_all_commits=true)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=PNMnasa&theme=radical&layout=compact)
-
----
-
 ### Featured Project
 
 #### [ForFuture](https://github.com/PNMnasa/ForFuture) — *AI Coding ASMR Simulator*
@@ -38,10 +11,32 @@ An experimental Python system integrating local LLMs with VTube Studio to simula
 - **Engineering quality:** Strictly typed (`mypy --strict` in CI), automated tests (`tests/`), and environment-based configuration (`.env.example`).
 - **Deep dive:** See the repository README for architecture, setup, and experiments.
 
----
+#### Other Projects
+- [Editor](https://github.com/PNMnasa/editor) — Rust text editor experiment.
 
+### Skill
+- **Languages:** C/C++, Python (typed), JavaScript/TypeScript, Go (Gin, Fiber), Dart
+- **Back-end:** Gin, Fiber, Express.js
+- **Front-end:** HTML/CSS, Flutter
+- **Database (basic):** MongoDB, SQL
+- **Tools:** Git (basic), Docker (learning)
+- **Other:** Discord Bot (Python, JS)
 
+**Learning:** Rust, Vulkan, React.js, Godot, Unity
 
-### **Contact**
-- **Email**: maingocphong216@gmail.com
-- **Discord**: pnmnasa
+### My favorite task
+- Rebuild projects with high legacy
+- Continue developing abandoned projects
+
+### The games I have played
+- OSU, AoV, HoK, ONI, Factorio, Mindustry, PvZ (1 & 2), Endfield
+
+### GitHub Stats
+[https://github-stats-extended.vercel.app/api?username=PNMnasa&theme=radical&show_icons=true&include_all_commits=true]
+
+[https://github-stats-extended.vercel.app/api/top-langs?username=PNMnasa&theme=radical&layout=compact]
+
+### Contact
+- **Email:** maingocphong216@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/phong-mai-824885397/
+- **Discord:** pnmnasa
