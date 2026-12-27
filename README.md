@@ -35,6 +35,11 @@ Name: Phong
 
 ---
 
-### **Contact**
+### Focus
+- **Core:** C/C++, Python (typed), Go (Gin/Fiber), TypeScript
+- **Data & Tools:** MongoDB, PostgreSQL (đang luyện), Git, Docker (cơ bản)
+- **Định hướng:** AI Engineering / Data Pipeline & Type-safe Backend
 
-- **Discord**: pnmnasa_game
+### **Contact**
+- **Email**: maingocphong216@gmail.com
+- **Discord**: pnmnasa
