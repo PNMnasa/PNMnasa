@@ -1,13 +1,17 @@
-Name: Phong
+## Phong (PNMnasa)
+
+Freshman in **Data Science & Artificial Intelligence** at Da Nang University of Science and Technology (DUT).  
+Focused on **AI Engineering / Data Pipelines** and **Type-safe Backend** development.
 
 ### **Skill**: 
 - **Front-end**: HTML/CSS, Flutter
-- **Back-end**: Gin(golang), Expressjs
-- **Database**: MongoDB, SQL
-- **Other**: Discord Bot(python and js),  
-- **Language**: C/C++, Python, Javascript, Dart, GoLang
+- **Back-end**: Gin, Fiber, Express.js
+- **Database**(basic): MongoDB, SQL
+- **Tools**(basic): Git
+- **Other**: Discord Bot(python and js)
+- **Language**: C/C++, Python(typed), JavaScript/TypeScript, Dart, GoLang(fiber, gin)
 
-**Learning**: Vulkan, Reactjs, Godot, Unity and Rust
+**Learning**: Vulkan, Reactjs, Godot, Unity, Docker and Rust
 
 ### **My favorite task**
 - Rebuild projects with high legacy
@@ -26,19 +30,17 @@ Name: Phong
 
 ---
 
-### **Projects**
+### Featured Project
 
-| Project | Description |
-|---------|-------------|
-| [*Editor*](https://github.com/PNMnasa/editor)     | Editor |
-| [ForFuture](https://github.com/PNMnasa/ForFuture) | a vtuber project with experiments |
+#### [ForFuture](https://github.com/PNMnasa/ForFuture) — *AI Coding ASMR Simulator*
+An experimental Python system integrating local LLMs with VTube Studio to simulate an interactive coding ASMR experience.
+- **What's inside:** Modular architecture with `spec.md`, docs, and integrations (OAuth, browser automation, simulated GitHub CLI workflows).
+- **Engineering quality:** Strictly typed (`mypy --strict` in CI), automated tests (`tests/`), and environment-based configuration (`.env.example`).
+- **Deep dive:** See the repository README for architecture, setup, and experiments.
 
 ---
 
-### Focus
-- **Core:** C/C++, Python (typed), Go (Gin/Fiber), TypeScript
-- **Data & Tools:** MongoDB, PostgreSQL (đang luyện), Git, Docker (cơ bản)
-- **Định hướng:** AI Engineering / Data Pipeline & Type-safe Backend
+
 
 ### **Contact**
 - **Email**: maingocphong216@gmail.com
