@@ -30,8 +30,8 @@ Name: Phong
 
 | Project | Description |
 |---------|-------------|
-| [*Editor*](https://github.com/PNMnasa/editor) | Editor |
-| *Your Project 2* | Description here |
+| [*Editor*](https://github.com/PNMnasa/editor)     | Editor |
+| [ForFuture](https://github.com/PNMnasa/ForFuture) | a vtuber project with experiments |
 
 ---
 
