@@ -32,9 +32,9 @@ An experimental Python system integrating local LLMs with VTube Studio to simula
 - OSU, AoV, HoK, ONI, Factorio, Mindustry, PvZ (1 & 2), Endfield
 
 ### GitHub Stats
-[https://github-stats-extended.vercel.app/api?username=PNMnasa&theme=radical&show_icons=true&include_all_commits=true]
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=PNMnasa&theme=radical&show_icons=true&include_all_commits=true)
 
-[https://github-stats-extended.vercel.app/api/top-langs?username=PNMnasa&theme=radical&layout=compact]
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=PNMnasa&theme=radical&layout=compact)
 
 ### Contact
 - **Email:** maingocphong216@gmail.com
